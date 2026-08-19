@@ -15,8 +15,7 @@ I enjoy building practical projects that combine **machine learning with real-wo
 * 🎓 Pursuing **M.Tech at IIT Kanpur**
 * 🤖 Interested in **Machine Learning, AI, NLP & Computer Vision**
 * 🧠 Strong interest in **Data Structures & Algorithms**
-* 💻 Experienced with **Python, C++, Java & SQL**
-* 📊 Interested in **Data Analysis, Statistical Modeling & Visualization**
+* 💻 Experienced with **Python, C++, SQL**
 * 🔬 Exploring **LLMs, RAG & Multimodal AI**
 * 💡 I enjoy building projects and learning by solving real-world problems
 
@@ -24,7 +23,7 @@ I enjoy building practical projects that combine **machine learning with real-wo
 
 ## 📌 Me
 
-I'm a passionate developer and data science enthusiast with a strong foundation in computer science fundamentals. Currently pursuing my M.Tech at IIT Kanpur, I focus on bridging the gap between theore[...] 
+I'm a passionate developer and data science enthusiast with a strong foundation in computer science fundamentals. Currently pursuing my M.Tech at IIT Kanpur.
 
 My journey in tech has been driven by curiosity and a desire to solve real-world problems through technology. I believe in continuous learning and applying knowledge to build impactful solutions.
 
