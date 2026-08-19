@@ -24,18 +24,9 @@ I enjoy building practical projects that combine **machine learning with real-wo
 
 ## 📌 Me
 
-I'm a passionate developer and data science enthusiast with a strong foundation in computer science fundamentals. Currently pursuing my M.Tech at IIT Kanpur, I focus on bridging the gap between theoretical knowledge and practical applications.
+I'm a passionate developer and data science enthusiast with a strong foundation in computer science fundamentals. Currently pursuing my M.Tech at IIT Kanpur, I focus on bridging the gap between theore[...] 
 
 My journey in tech has been driven by curiosity and a desire to solve real-world problems through technology. I believe in continuous learning and applying knowledge to build impactful solutions.
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AniketPatil1710&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AniketPatil1710&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
-</p>
 
 ---
 
