@@ -22,6 +22,14 @@ I enjoy building practical projects that combine **machine learning with real-wo
 
 ---
 
+## 📌 Me
+
+I'm a passionate developer and data science enthusiast with a strong foundation in computer science fundamentals. Currently pursuing my M.Tech at IIT Kanpur, I focus on bridging the gap between theoretical knowledge and practical applications.
+
+My journey in tech has been driven by curiosity and a desire to solve real-world problems through technology. I believe in continuous learning and applying knowledge to build impactful solutions.
+
+---
+
 ## 📊 GitHub Stats
 
 <p align="center">
