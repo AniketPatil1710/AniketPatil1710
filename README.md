@@ -2,14 +2,6 @@
 
 # Hi 👋, I'm Aniket Patil
 
-### M.Tech @ IIT Kanpur | AI/ML Enthusiast | Software & Data Science
-
-I'm an **M.Tech student at IIT Kanpur** interested in **Machine Learning, Artificial Intelligence, NLP, Computer Vision, and Data Structures & Algorithms**.
-
-I enjoy building practical projects that combine **machine learning with real-world applications**, while continuously improving my problem-solving and software development skills.
-
----
-
 ## 🚀 About Me
 
 * 🎓 Pursuing **M.Tech at IIT Kanpur**
@@ -18,14 +10,6 @@ I enjoy building practical projects that combine **machine learning with real-wo
 * 💻 Experienced with **Python, C++, SQL**
 * 🔬 Exploring **LLMs, RAG & Multimodal AI**
 * 💡 I enjoy building projects and learning by solving real-world problems
-
----
-
-## 📌 Me
-
-I'm a passionate developer and data science enthusiast with a strong foundation in computer science fundamentals. Currently pursuing my M.Tech at IIT Kanpur.
-
-My journey in tech has been driven by curiosity and a desire to solve real-world problems through technology. I believe in continuous learning and applying knowledge to build impactful solutions.
 
 ---
 
@@ -39,7 +23,3 @@ My journey in tech has been driven by curiosity and a desire to solve real-world
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
   </a>
 </p>
-
----
-
-### ✨ *"Build. Learn. Solve. Repeat."*
